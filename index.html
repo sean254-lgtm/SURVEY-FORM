@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">DevSetup & Coding Flow Survey</h1>
+    <p id="description">Share how you organize your code editor, terminal workflow, and daily practice sessions.</p>
+    <form id="survey-form">
+      <label for="name" id="name-label">Your Name
+        <input id="name" type="text" placeholder="Enter your full name" required>
+      </label>
+      <label for="email" id="email-label">
+        Email Address
+        <input type="email" id="email" placeholder="you@example.com" required>
+      </label>
+      <label for="number" id="number-label">Years Coding (1–30)
+        <input type="number" id="number" min="1" max="30" required placeholder="e.g., 3">
+      </label>
+      <label for="dropdown">Which environment do you use?</label>
+      <select id="dropdown">
+        <option value="vs code + terminal">VS Code + Terminal</option>
+        <option value="browser based ide">Browser-Based IDE</option>
+        <option value="vim">Vim / Neovim</option>
+        <option value="jetbrains">JetBrains IDE</option>
+      </select>
+      <p>Preffered coding time</p>
+      <input type="radio" id="morning" name="coding-time" value="morning">
+      <label for="morning">Morning</label>
+      <input type="radio" id="afternoon" name="coding-time" value="afternoon">
+      <label for="afternoon">Afternoon</label>
+      <input type="radio" id="late-night" name="coding-time" value="late-night">
+      <label for="late-night">Late Night</label>
+      <p>Tools and habits used</p>
+      <input type="checkbox" value="git-and-github">
+      <label>Git & GitHub</label>
+      <input type="checkbox" value="automated-tests">
+      <label>Automated Tests</label>
+      <input type="checkbox" value="keyboard-shortcuts">
+      <label>Keyboard Shortcuts</label>
+      <input type="checkbox" value="code-reviews">
+      <label>Code Reviews</label>
+      <textarea  placeholder="What improves your focus when building projects or debugging?" rows="5" cols="40"></textarea>
+      <button type="submit" id="submit">Submit</button>
+    </form>
+  </body>
+</html>
